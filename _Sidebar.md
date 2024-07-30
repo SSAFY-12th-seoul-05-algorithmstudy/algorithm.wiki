@@ -1,5 +1,5 @@
 ## Home
-- [진행 방식]()
+- [진행 방식](https://github.com/SSAFY-12th-seoul-05-algorithmstudy/algorithm/wiki/%EC%A7%84%ED%96%89-%EB%B0%A9%EC%8B%9D)
 
 ## 문제
 - [문제 선정 방법]()

@@ -14,7 +14,7 @@
 
 <br>
 
-# Team Profile
+# 👨‍💻 Team Profile
 | 김지승 | 김현진 | 조희주 | 김민성 | 윤수정 |
 | :---: | :---: | :---: | :---: | :---: |
 | <p align="center"><img src="https://avatars.githubusercontent.com/u/152263125?v=4" style="width:100px;" /></p> | <p align="center"><img src="https://avatars.githubusercontent.com/u/154870548?v=4" style="width:100px;"/></p> | <p align="center"><img src="https://avatars.githubusercontent.com/u/121915790?v=4" style="width:100px;" /></p> | <p align="center"><img src="https://avatars.githubusercontent.com/u/152263125?v=4" style="width:100px; border-radius: 50%" /></p> | <p align="center"><img src="https://avatars.githubusercontent.com/u/152263125?v=4" style="width:100px;" /></p> |
